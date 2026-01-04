@@ -49,11 +49,6 @@ https://www.figma.com/design/kQDSsTXtzxPnjvUXV6IhtQ/%D8%B9%D8%A7%D9%84%D8%B3%D8%
 
 ---
 
-## 📸 Screenshots
-Design screens can be exported from Figma and added to a `screenshots/` folder for quick preview.
-
----
-
 ## 📌 Notes
 - This project represents the **design phase only**
 - No backend or frontend code is included
